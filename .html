@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediCare AI Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ZARA's care Hospital</h1>
+    <p>Your Health, Our Priority</p>
+</header>
+
+<div class="container">
+
+    <!-- Chatbot Section -->
+    <div class="chat-section">
+        <h2>Doctor AI Assistant</h2>
+        <div id="chatBox" class="chat-box"></div>
+
+        <input type="text" id="userInput" placeholder="Describe your symptoms...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <!-- Appointment Section -->
+    <div class="appointment-section">
+        <h2>Book Appointment</h2>
+
+        <input type="text" id="patientName" placeholder="Patient Name">
+        <input type="date" id="appointmentDate">
+
+        <select id="doctor">
+            <option>Select Doctor</option>
+            <option>Dr. arifa – General Physician</option>
+            <option>Dr. zara – Cardiologist</option>
+            <option>Dr. afi – Neurologist</option>
+        </select>
+
+        <button onclick="bookAppointment()">Book Now</button>
+
+        <p id="appointmentStatus"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
